@@ -1,0 +1,42 @@
+{
+  "page_title_has_input": true,
+  "form_count": 1,
+  "tabs": [
+    "支出",
+    "収入",
+    "振替"
+  ],
+  "field_labels": [
+    "品目名",
+    "カテゴリ",
+    "金額",
+    "メモ",
+    "合計金額",
+    "出金元",
+    "全体のカテゴリ",
+    "日付",
+    "お店"
+  ],
+  "item_rows": 3,
+  "item_name_class": "ItemForm-module__itemInput",
+  "category_input_class": "ItemForm-module__itemInput",
+  "amount_class": "ItemForm-module__itemNumberInput",
+  "amount_readonly": true,
+  "calculator_class": "CalculatorField-module__calculator",
+  "calculator_buttons": [],
+  "calculator_result_class": null,
+  "comment_class": "ItemForm-module__itemInput",
+  "combobox_label": true,
+  "combobox_supplement": true,
+  "account_select_class": "SelectField-module__selectBox",
+  "overall_category_input": true,
+  "shop_input": true,
+  "date_input_class": "DatePicker-module__defaultInput",
+  "date_picker_parts": [
+    "colLeft",
+    "colCenter",
+    "colRight",
+    "date___"
+  ],
+  "submit_value": "入力する"
+}

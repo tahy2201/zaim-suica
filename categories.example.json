@@ -1,0 +1,23 @@
+{
+  "_説明": "Zaim Web版のジャンル。name は候補の表示名、code はその右に出る4桁の番号。overrides のキーは 'YYYY-MM-DD'（その日の物販すべて）か 'YYYY-MM-DD:金額'（その物販だけ）",
+  "account": "モバイルSuica",
+  "train": {
+    "name": "電車",
+    "code": "0901"
+  },
+  "goods_default": {
+    "name": "飲み会など",
+    "code": "0510"
+  },
+  "overrides": {
+    "2025-01-15": {
+      "name": "飲み会など",
+      "code": "0510"
+    },
+    "2025-01-10:500": {
+      "name": "その他",
+      "code": "0909",
+      "comment": "メモに入る文字"
+    }
+  }
+}
